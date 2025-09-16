@@ -27,9 +27,8 @@ const SignIn: React.FC = () => {
                 <Icon name="eye" className="w-5 h-5" />
               </button>
             </div>
-            link
-            <button type="submit" className="w-full py-3 px-6 bg-red-500 text-white font-bold rounded-lg hover:bg-red-600 transition-colors">
-              <Link to="/home" className="w-full py-3 px-6 bg-red-500 text-white font-bold rounded-lg hover:bg-red-600 transition-colors">
+            <button type="submit" className="w-full py-3 px-6 bg-red-500 text-white font-bold rounded-lg hover:bg-indigo-600 transition-colors">
+              <Link to="/home" className="block w-full h-full">
                 Sign In
               </Link>
             </button>
@@ -48,7 +47,7 @@ const SignIn: React.FC = () => {
           </div>
 
           <p className="text-center text-sm text-gray-600 mt-8">
-            Don't have an account? <Link to="/signup" className="font-bold text-red-500 hover:underline">Sign up</Link>
+            Don't have an account? <Link to="/signup" className="font-bold text-red-500 hover:underline hover:text-indigo-600">Sign up</Link>
           </p>
         </div>
         {/* Right Side: Image */}

@@ -46,15 +46,15 @@ const SignUp: React.FC = () => {
                 <Icon name="eye" className="w-5 h-5" />
               </button>
             </div>
-            <button type="submit" className="w-full py-3 px-6 bg-red-500 text-white font-bold rounded-lg hover:bg-red-600 transition-colors">
-              <Link to="/home" className="w-full py-3 px-6 bg-red-500 text-white font-bold rounded-lg hover:bg-red-600 transition-colors">
+            <button type="submit" className="w-full py-3 px-6 bg-red-500 text-white font-bold rounded-lg hover:bg-indigo-600 transition-colors">
+              <Link to="/home" className="">
                 Sign Up
               </Link>
             </button>
           </form>
 
           <p className="text-center text-sm text-gray-600 mt-8">
-            Already have an account? <Link to="/signin" className="font-bold text-red-500 hover:underline">Log in</Link>
+            Already have an account? <Link to="/signin" className="font-bold text-red-500 hover:underline hover:text-indigo-600">Log in</Link>
           </p>
         </div>
       </div>

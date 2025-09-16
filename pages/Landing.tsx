@@ -43,11 +43,11 @@ const Landing: React.FC = () => {
   return (
     <div className="bg-white text-gray-900 min-h-screen">
       {/* Header */}
-      <header className="absolute top-0 left-0 right-0 z-50">
+      <header className="absolute top-0 left-0 right-0 z-50 border-2 border-b-black">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
             <div className="flex items-center justify-between h-20">
                 <Link to="/" className="text-2xl font-bold text-gray-900 tracking-wider">
-                    Driftly.
+                    Dri<span className='text-rose-400'>ftly</span>
                 </Link>
                 <div className="flex items-center space-x-4">
                     <Link to="/signin" className="text-sm font-medium text-gray-500 hover:text-black transition-colors py-2 px-4 border-2 border-black rounded-lg hover:bg-indigo-600 hover:text-white">
@@ -78,17 +78,17 @@ const Landing: React.FC = () => {
                             to="/home"
                             className="inline-flex items-center bg-rose-500 text-white font-bold py-3 px-6 rounded-lg text-base hover:bg-indigo-600 transition-all duration-300"
                         >
-                            See all <Icon name="arrowRight" className="w-4 h-4 ml-2" />
+                            Get Started <Icon name="arrowRight" className="w-4 h-4 ml-2" />
                         </Link>
                         <button className="inline-flex items-center font-bold py-3 px-6 rounded-lg text-base border-2 border-gray-300 hover:bg-gray-100 transition-all duration-300">
-                           <Icon name="play" className="w-6 h-6 mr-2" /> Play Video
+                           <Icon name="play" className="w-6 h-6 mr-2" /> Lets Go!
                         </button>
                     </div>
                 </div>
 
                 {/* Right Image */}
                 <div className="relative flex items-center justify-center">
-                    <div className="absolute w-full h-4/5 bg-gray-100 rounded-full blur-2xl"></div>
+                    <div className="absolute w-full h-4/5 bg-gray-100 rounded-3xl blur-2xl"></div>
                      <img 
                         src={featuredProduct.imageUrl} 
                         alt={featuredProduct.name} 

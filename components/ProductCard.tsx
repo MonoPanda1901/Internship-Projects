@@ -13,7 +13,7 @@ const ProductCard: React.FC<ProductCardProps> = ({ product }) => {
       to={`/product/${product.id}`} 
       className="group block bg-rose-400 rounded-2xl p-4 transition-transform duration-300 hover:-translate-y-2"
     >
-      <div className="aspect-square w-full overflow-hidden rounded-xl bg-white flex items-center justify-center">
+      <div className="aspect-square w-full overflow-hidden rounded-xl bg-black flex items-center justify-center">
         <img
           src={product.imageUrl}
           alt={product.name}

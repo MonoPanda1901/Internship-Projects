@@ -29,9 +29,9 @@ export const products: Product[] = [
     specs: [{ key: 'Material', value: 'Weatherproof 400D nylon canvas' }, { key: 'Capacity', value: '20L' }],
     sizes: [],
     colors: [
-      { name: 'Ash', hex: '#E0E0E0' },
-      { name: 'Midnight', hex: '#191970' },
-      { name: 'Charcoal', hex: '#36454F' },
+      { name: 'Ash', hex: '#a67f55' },
+      { name: 'Midnight', hex: '#000000' },
+      { name: 'Charcoal', hex: '#513322' },
     ],
     bgColor: '#f1f1f1'
   },
@@ -48,7 +48,7 @@ export const products: Product[] = [
     sizes: [],
     colors: [
       { name: 'Black', hex: '#000000' },
-      { name: 'Sage', hex: '#9CAF88' },
+      { name: 'Sage', hex: '#513322' },
     ],
     bgColor: '#e8f3f3'
   },
@@ -64,9 +64,9 @@ export const products: Product[] = [
     specs: [{ key: 'Material', value: 'Recycled polyester' }, { key: 'Capacity', value: '15L' }],
     sizes: [],
     colors: [
-      { name: 'Mustard', hex: '#FFDB58' },
-      { name: 'Red', hex: '#D22B2B' },
-      { name: 'Black', hex: '#000000' },
+      { name: 'Mustard', hex: '#626264' },
+      { name: 'Red', hex: '#2d2d31' },
+      { name: 'Black', hex: '#3a415e' },
     ],
     bgColor: '#fef6e3'
   },
@@ -92,7 +92,7 @@ export const products: Product[] = [
     name: 'SmartWatch Pro',
     category: 'Tech',
     price: 299.99,
-    imageUrl: smartwatchimage, // Changed to a more specific name
+    imageUrl: smartwatchimage, // Changed this
     images: [smartwatchimage],
     rating: 4,
     description: 'A feature-rich smartwatch with advanced health tracking, smart notifications, and a vibrant display.',
@@ -100,15 +100,15 @@ export const products: Product[] = [
     sizes: [],
     colors: [
       { name: 'Black', hex: '#000000' },
-      { name: 'Silver', hex: '#C0C0C0' },
+      { name: 'Silver', hex: '#ffffff' },
     ],
     bgColor: '#e6e6fa'
   },
-  // New additions below:
+  // New item batch
   {
     id: 6,
     name: 'Noise-Cancelling Headphones',
-    category: 'Audio', // Changed from Headphones to Audio for consistency with categoryItems
+    category: 'Audio', // Changed this
     price: 249.00,
     imageUrl: headphonesimage,
     images: [headphonesimage],
@@ -119,7 +119,7 @@ export const products: Product[] = [
     colors: [
       { name: 'Black', hex: '#000000' },
       { name: 'Silver', hex: '#C0C0C0' },
-      { name: 'Rose Gold', hex: '#B76E79' },
+      { name: 'Rose Gold', hex: '#4459ce' },
     ],
     bgColor: '#f8f8f8'
   },

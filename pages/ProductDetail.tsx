@@ -74,7 +74,13 @@ const ProductDetail: React.FC = () => {
                                     </div>
                                 </>
                             )}
-
+                            {/* Price */}
+                            <div className="flex flex-col gap-2 mb-4">
+                                <h2 className="text-lg font-semibold">Description</h2>
+                                <p className="text-gray-600 leading-relaxed">
+                                    {product.description || "No description available for this product."}
+                                </p>
+                            </div>
                              {/* Color Selector */}
                              {product.colors && product.colors.length > 0 && (
                                 <>

@@ -23,7 +23,6 @@ const categoryItems = [
     { title: 'Home Essentials', subtitle: 'Stylish Decor', color: 'bg-blue-200', textColor: 'text-black', image: homeImage, link: '/shop' },
     { title: 'Laptops', subtitle: 'Computers', color: 'bg-green-200', textColor: 'text-black', image: homeImage, link: '/shop' },
     { title: 'Headphones', subtitle: 'Audio', color: 'bg-purple-200', textColor: 'text-black', image: techImage, link: '/shop' },
-    // New additions below:
     { title: 'Fashion Forward', subtitle: 'Apparel & Accessories', color: 'bg-pink-300', textColor: 'text-black', image: fashionImage, link: '/shop' },
     { title: 'Gaming Zone', subtitle: 'Consoles & Peripherals', color: 'bg-red-700', textColor: 'text-white', image: gamingimage, link: '/shop' },
     { title: 'Fitness & Wellness', subtitle: 'Gear & Supplements', color: 'bg-green-500', textColor: 'text-white', image: fitimage, link: '/shop' },
@@ -52,12 +51,12 @@ const Home: React.FC = () => {
         <div className="bg-white">
             <div className="container mx-auto px-4 sm:px-6 lg:px-8">
                 {/* Hero Section */}
-                <section className="relative my-12 flex items-center bg-slate-200 rounded-3xl overflow-hidden min-h-[500px]">
+                <section className="relative my-12 flex items-center bg-rose-400 rounded-3xl overflow-hidden min-h-[500px]">
                     <div className="w-full lg:w-1/2 p-8 lg:p-16 z-10">
-                        <h3 className="text-gray-500 font-medium">Driftly Collection</h3>
-                        <h1 className="text-5xl md:text-7xl font-extrabold my-4 leading-tight">DISCOVER <span className="block text-gray-400">YOUR FIND</span></h1>
-                        <p className="mt-4 text-lg text-gray-600 max-w-md">A curated selection of goods for the modern individual. Quality, design, and style, delivered to your door.</p>
-                        <Link to="/shop" className="mt-6 inline-block bg-red-500 text-white font-bold py-3 px-8 rounded-lg hover:bg-red-600 transition-all duration-300">
+                        <h3 className="text-white font-medium">Driftly Collection</h3>
+                        <h1 className="text-5xl md:text-7xl font-extrabold my-4 leading-tight">DISCOVER <span className="block text-white">YOUR FIND</span></h1>
+                        <p className="mt-4 text-lg text-gray-200 max-w-md">A curated selection of goods for the modern individual. Quality, design, and style, delivered to your door.</p>
+                        <Link to="/shop" className="mt-6 inline-block bg-red-500 text-white font-bold py-3 px-8 rounded-lg hover:bg-indigo-600 transition-all duration-300">
                             Shop All
                         </Link>
                     </div>
